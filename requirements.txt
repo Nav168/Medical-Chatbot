@@ -1,0 +1,6 @@
+langchain
+flask
+pypdf
+python-dotenv
+langchain-openai
+pinecone-client
